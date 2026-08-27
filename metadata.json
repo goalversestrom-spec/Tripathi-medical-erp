@@ -1,6 +1,0 @@
-{
-  "name": "Tripathi Medical ERP",
-  "description": "Comprehensive Marg-style Medical ERP with inventory tracking, batch/expiry alerts, automated GST reporting, billing with UPI, accounts ledger, supplier management, role-based access, and offline data sync.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
